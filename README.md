@@ -1,2 +1,3 @@
 # Python-project
-Group project using pytghon
+Alarm Clock (Text-Based)
+
